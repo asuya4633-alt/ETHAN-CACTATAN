@@ -11,7 +11,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.7" }
       - run: gradle assembleDebug --no-daemon
-        working-directory: AutoAppSwitcher
+        working-directory: catatan-ethan
       - uses: actions/upload-artifact@v4
         with:
           name: catatan-ethan-debug-apk
